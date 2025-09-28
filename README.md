@@ -57,19 +57,29 @@ cd Collapsible Sidebar
 ```
 3. Open the project in your browser
 
-▶ Usage
+---
+
+## ▶ Usage
 - Click the toggle button to open or close the sidebar.
 
 - Navigate using the links with icons.
 
 - Resize the browser window to see responsive behavior.
 
-# Live Demo Link:
+---
 
-📝 Bonus
+# Live Demo Link: 
+
+- https://drive.google.com/file/d/1DCtFLlOKkSknAUaOes7VRwJB82xg6baJ/view?usp=sharing
+
+---
+
+## 📝 Bonus
 - Added mobile responsiveness with media queries.
 
 - Smooth transitions for a better user experience.
+
+---
 
 👤 Author: Maida Kosser
 
